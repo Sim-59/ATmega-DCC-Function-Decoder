@@ -13,7 +13,7 @@
 //  CV17/CV18 lange Dekoderadresse, kann mit CV29-Bit5 = 1 (64) aktiviert werden
 //  CV29 = Configurations-Byte, default 2, 
 //    Bit0 = 1 (1) dreht die Fahrtrichtung um
-//    Bit5 = 1 (64) aktiviert erweiterte Adressierung mit CV17/CV18
+//    Bit5 = 1 (32) aktiviert erweiterte Adressierung mit CV17/CV18
 //  CV33 ... CV46 Funktionsmapping für LR, AUX1, AUX2
 //      CV33 default 1,  F0-Vorwärts steuert LV bzw. LF, z.B. Schlusslicht Vorwärtsfahrt
 //      CV34 default 2,  F0-Rückwärts steuert LR, z.B. Schlusslicht Rückwärtsfahrt
