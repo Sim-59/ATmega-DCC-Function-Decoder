@@ -1,5 +1,5 @@
 # DCC-Dekoder mit ATmega328
-![description](https://github.com/Sim-59/ATmega-DCC-Signal-Decoder/blob/main/images/PCB_SigDec_01k.jpg)
+![description](https://github.com/Sim-59/ATmega-DCC-Function-Decoder/blob/main/images/PCB_FnDec_01k.jpg)
 ## Hardware
 Ausgehend von der [4-Port-Variante](https://simandit.de/simwiki/doku.php?id=modellbahn:umbauten:dcc-dekoder#multi-funktions-dekoder_4-port) des DCC-Dekoders mit ATtiny85 wurde eine neue [Leiterplatte](https://simandit.de/simwiki/doku.php?id=modellbahn:umbauten:dcc-dekoder#dcc-signal-dekoder_mit_atmega328) mit einem ATmega328 und sechs Ausgängen entwickelt. Die Verorgung erfolgt über das DCC-Gleissignal.\
 Mit Transistoren für die Funktionsausgänge wird die gleichgerichtete Gleisspannung geschaltet. Die Funktionsausgänge unterstützen Dimmen und Fade-In und FadeOut sowie Blinken. Für LEDs sind Bestückungsplätze für Vorwiderstände vorhanden.\
