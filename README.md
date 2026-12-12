@@ -5,12 +5,13 @@ Ausgehend von der [4-Port-Variante](https://simandit.de/simwiki/doku.php?id=mode
 Mit Transistoren für die Funktionsausgänge wird die gleichgerichtete Gleisspannung geschaltet. Die Funktionsausgänge unterstützen Dimmen und Fade-In und FadeOut sowie Blinken. Für LEDs sind Bestückungsplätze für Vorwiderstände vorhanden.
 
 Zur Erzeugung des ACK-Signals ist ein Anschluss vorgesehen, der vorübergehend zum Lesens der CVs durch einen Schalter oder Jumper überbrückt werden kann. CV-Schreiben ist auch ohne diesen möglich.
-Mit der Variante FnDecoder_5P_ACK wird AUX2 nur für ACK verwendet. Dafür sind die Kontakte zu überbrücken.
+
+Mit der Variante **FnDecoder_5P_ACK** wird **AUX2** nur für ACK verwendet. Dafür können die Kontakte dauerhaft überbrückt werden.
 
 ## DCC-Funktionsdekoder
 
 ### Zielstellung
-Mit dem Dekoder können sechs Ausgänge z.B. in einem Steuerwagen über die Funktionstasten geschaltet werden. Zwei dieser Ausgänge reagieren richtungsabhängig. Die Ausgänge sind dimmbar und können auf andere Funktionstasten gemappt werden. Die Richtungsabhängigkeit soll für 6 unabhängige Ausgänge abschaltbar sein.
+Mit dem Dekoder können sechs (fünf) Ausgänge z.B. in einem Steuerwagen über die Funktionstasten geschaltet werden. Zwei dieser Ausgänge reagieren richtungsabhängig. Die Ausgänge sind dimmbar und können auf andere Funktionstasten gemappt werden. Die Richtungsabhängigkeit soll für 6 unabhängige Ausgänge akonfigurierbar sein.
 
 ### Software
 Der Arduino-Sketch verwendet die [NmraDcc-Bibliothek](https://github.com/mrrwa/NmraDcc) von [MRRWA](http://mrrwa.org/), die über die Arduino-Bibliotheksverwaltung eingebunden werden kann. 
